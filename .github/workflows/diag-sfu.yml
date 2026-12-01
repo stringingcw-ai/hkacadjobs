@@ -1,0 +1,38 @@
+name: SFU access check (one-off)
+
+# What SFU's careers pages return to a GitHub runner, as a plain request and in a
+# browser, after the 1 Dec 2026 run got HTTP 403 (scraper/diag_sfu.py). Read-only,
+# no secrets. Runs on pushes to this branch only and is removed after use.
+on:
+  push:
+    branches: ["claude/quirky-mendel-ro41pv"]
+    paths:
+      - ".github/workflows/diag-sfu.yml"
+      - "scraper/diag_sfu.py"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: scraper
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Check SFU
+        run: python diag_sfu.py
