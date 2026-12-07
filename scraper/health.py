@@ -34,11 +34,12 @@ from pathlib import Path
 HEALTH_FILE   = Path(__file__).parent / "scrape_health.json"
 CSV_PATH      = Path(__file__).parent.parent / "jobs.csv"
 MAX_AGE       = timedelta(hours=12)   # the record must come from this workflow run
-STATUS_ICON   = {"ok": "✅", "partial": "🟠", "empty": "🔴", "crashed": "🔴"}
+STATUS_ICON   = {"ok": "✅", "partial": "🟠", "empty": "🔴", "crashed": "🔴", "blocked": "⛔"}
 STATUS_MEANING = {
     "partial": "returned far fewer jobs than usual",
     "empty":   "returned no jobs",
     "crashed": "crashed",
+    "blocked": "turned the scraper away with a bot check",
 }
 
 
@@ -50,6 +51,29 @@ def load_latest_run():
     return runs[-1] if runs else None
 
 
+def describe(r):
+    detail = f"{r['university']} {STATUS_MEANING.get(r['status'], r['status'])}: " \
+             f"{r['scraped']} scraped vs ~{r['expected']} usual; " \
+             f"kept {r['kept_from_previous']} jobs from the previous run"
+    if r.get("error"):
+        detail += f" ({r['error']})"
+    if r.get("blocked_by"):
+        detail += f" ({r['blocked_by']})"
+    if r["status"] == "blocked" and not r["kept_from_previous"]:
+        detail += " — its jobs are no longer shown"
+    return detail
+
+
+def is_warning(r):
+    """A site that turns the scraper away with a bot check isn't a scraper fault: a
+    warning while its earlier jobs are still shown, an error once they're gone."""
+    return r["status"] == "blocked" and r["kept_from_previous"] > 0
+
+
+def find_warnings(run):
+    return [describe(r) for r in (run or {}).get("results", {}).values() if is_warning(r)]
+
+
 def find_problems(run, notify_outcome, now):
     problems = []
     if not run:
@@ -58,13 +82,8 @@ def find_problems(run, notify_outcome, now):
     if now - run_at > MAX_AGE:
         problems.append(f"latest scrape record is from {run['run_at']} — today's scrape didn't finish")
     for name, r in run["results"].items():
-        if r["status"] != "ok":
-            detail = f"{r['university']} {STATUS_MEANING.get(r['status'], r['status'])}: " \
-                     f"{r['scraped']} scraped vs ~{r['expected']} usual; " \
-                     f"kept {r['kept_from_previous']} jobs from the previous run"
-            if r.get("error"):
-                detail += f" ({r['error']})"
-            problems.append(detail)
+        if r["status"] != "ok" and not is_warning(r):
+            problems.append(describe(r))
     if notify_outcome == "failure":
         problems.append("notify.py failed or skipped most alert subscriptions — see the 'Send job alert emails' step log")
     return problems
@@ -139,6 +158,7 @@ def main():
 
     run = load_latest_run()
     problems = find_problems(run, args.notify_outcome, datetime.now(timezone.utc)) + check_csv()
+    warnings = find_warnings(run)
     table = render_table(run) if run else "(no scrape record)"
 
     print("── HKAcadJobs scrape health ──────────────────────────")
@@ -150,11 +170,16 @@ def main():
     if summary:
         with open(summary, "a", encoding="utf-8") as f:
             f.write("## Scrape health\n\n")
-            f.write("\n".join(f"- ⚠️ {p}" for p in problems) + "\n\n" if problems else "All institutions OK.\n\n")
+            f.write("\n".join(f"- ⚠️ {p}" for p in problems) + "\n\n" if problems
+                    else "No scraper problems.\n\n" if warnings else "All institutions OK.\n\n")
+            if warnings:
+                f.write("\n".join(f"- ⛔ {w}" for w in warnings) + "\n\n")
             f.write(table + "\n")
 
+    for w in warnings:
+        print(f"::warning title=Scrape health::{w}")
     if not problems:
-        print("All institutions OK.")
+        print("All institutions OK." if not warnings else "No scraper problems (see the warnings above).")
         return
     for p in problems:
         print(f"::error title=Scrape health::{p}")
