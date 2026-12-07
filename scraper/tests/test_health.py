@@ -21,6 +21,19 @@ def test_partial_and_crashed_are_reported():
     assert len(problems) == 2 and any("HKU" in p for p in problems)
 
 
+def test_a_blocked_site_is_a_warning_while_its_jobs_are_still_shown():
+    r = run(sfu="blocked", hku="ok")
+    r["results"]["sfu"]["blocked_by"] = "www.sfu.edu.hk (Cloudflare challenge)"
+    assert health.find_problems(r, "success", NOW) == []
+    [warning] = health.find_warnings(r)
+    assert "SFU turned the scraper away with a bot check" in warning
+    assert "www.sfu.edu.hk (Cloudflare challenge)" in warning
+    # Once the 14-day fallback has run out its jobs are gone: an error again
+    r["results"]["sfu"]["kept_from_previous"] = 0
+    [problem] = health.find_problems(r, "success", NOW)
+    assert "its jobs are no longer shown" in problem and health.find_warnings(r) == []
+
+
 def test_missing_or_stale_record():
     assert health.find_problems(None, "", NOW)
     stale = run(hku="ok")

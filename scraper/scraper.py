@@ -23,7 +23,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from core import (
-    detect_rank, FIELDNAMES, is_active, is_within_retention, normalise_deadline,
+    BLOCKED_HOSTS, detect_rank, FIELDNAMES, is_active, is_within_retention, normalise_deadline,
     PLACEHOLDER_MARKER, reconcile_summary_deadline, TODAY, _existing_descriptions,
     _has_good_desc, _previous_rows,
 )
@@ -101,7 +101,9 @@ def expected_count(runs, name, previous_count):
     """A scraper's usual job count: the median of its last 7 recorded runs plus
     the previous CSV's count, so it works from the first run and settles within
     a few days if a portal genuinely shrinks."""
-    samples = [r["results"][name]["scraped"] for r in runs[-7:] if name in r.get("results", {})]
+    # Nights a site turned the scraper away say nothing about its size.
+    samples = [r["results"][name]["scraped"] for r in runs[-7:]
+               if name in r.get("results", {}) and r["results"][name]["status"] != "blocked"]
     samples.append(previous_count)
     return statistics.median(samples)
 
@@ -220,6 +222,7 @@ def main():
             previous = [r for code in SCRAPER_UNI_CODES.get(name, []) for r in existing_rows.get(code, [])]
             expected = expected_count(health_runs, name, len(previous))
             error = ""
+            BLOCKED_HOSTS.clear()
             try:
                 jobs = scraper() or []
             except Exception as e:
@@ -239,6 +242,11 @@ def main():
                 status = "partial"
             else:
                 status = "ok"
+            # Nothing (or too little) because the site answered with a bot check:
+            # not a scraper break, so the health check warns instead of failing.
+            blocked_by = "; ".join(f"{h} ({kind})" for h, kind in BLOCKED_HOSTS.items())
+            if blocked_by and status in ("empty", "partial"):
+                status = "blocked"
 
             # On any failure, keep the previous run's rows for this institution
             # that weren't re-scraped, so they don't vanish today and come back
@@ -267,6 +275,8 @@ def main():
             }
             if error:
                 health_results[name]["error"] = error[:300]
+            if status == "blocked":
+                health_results[name]["blocked_by"] = blocked_by[:300]
             time.sleep(1)  # polite delay between universities
 
     all_jobs = deduplicate(all_jobs)

@@ -4,6 +4,13 @@ All notable changes to HKAcadJobs are recorded here, grouped by date.
 
 ---
 
+## 2026-12-07
+
+### Scraping and data
+- A university website that turns automated visitors away no longer turns the whole nightly check red. Saint Francis University (SFU) has answered every run since 1 Dec with Cloudflare's "Just a moment..." bot check, so no SFU jobs could be read. Such a site is now marked as blocked: its jobs from before stay listed (for up to 14 days, as for any failing site) and the check shows a warning; once they are gone it is an error again
+
+---
+
 ## 2026-11-22
 
 ### Scraping and data

@@ -288,9 +288,31 @@ def reconcile_summary_deadline(job):
         job["description"] = desc[:m.start(2)] + pretty + desc[m.end(2):]
 
 
+# Hosts that answered with a bot check during this run (host → what kind).
+# scraper.py records an institution that got nothing back because of one as
+# "blocked" rather than broken: the site turns automated requests away (SFU
+# from 1 Dec 2026), which no scraper fix gets round.
+BLOCKED_HOSTS: dict = {}
+
+
+def bot_check(resp):
+    """The kind of bot check a response is ('' if it isn't one): Cloudflare's
+    "Just a moment..." challenge or an AWS WAF challenge."""
+    if resp.status_code not in (202, 403, 429, 503):
+        return ""
+    headers = {k.lower(): v for k, v in resp.headers.items()}
+    if headers.get("cf-mitigated") == "challenge" or (
+            "cloudflare" in headers.get("server", "").lower() and "Just a moment" in resp.text[:3000]):
+        return "Cloudflare challenge"
+    if "x-amzn-waf-action" in headers:
+        return f"AWS WAF {headers['x-amzn-waf-action']}"
+    return ""
+
+
 def get_soup(url, timeout=15, legacy_ssl=False):
     """Fetch a URL and return a BeautifulSoup object.
     legacy_ssl=True enables unsafe legacy TLS renegotiation (needed for EdUHK).
+    A bot check is recorded in BLOCKED_HOSTS and returns None.
     """
     try:
         if legacy_ssl:
@@ -316,6 +338,11 @@ def get_soup(url, timeout=15, legacy_ssl=False):
             resp = session.get(url, headers=HEADERS, timeout=timeout, verify=False)
         else:
             resp = requests.get(url, headers=HEADERS, timeout=timeout)
+        check = bot_check(resp)
+        if check:
+            BLOCKED_HOSTS[urllib.parse.urlparse(url).hostname] = check
+            print(f"  ⛔ {url}: HTTP {resp.status_code}, {check} — the site turns automated requests away")
+            return None
         resp.raise_for_status()
         return BeautifulSoup(resp.text, "html.parser")
     except Exception as e:

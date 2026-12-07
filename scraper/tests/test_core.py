@@ -81,3 +81,39 @@ def test_due_for_recheck_is_one_weekday_per_job(monkeypatch):
         monkeypatch.setattr(core, "TODAY", date(2026, 9, 21 + d))
         days.append(core.due_for_recheck("CUHK-1234"))
     assert days.count(True) == 1
+
+
+class Resp:
+    def __init__(self, status, text="", headers=None):
+        self.status_code, self.text, self.headers = status, text, headers or {}
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise core.requests.HTTPError(f"{self.status_code} Error")
+
+
+CLOUDFLARE = Resp(403, "<html><head><title>Just a moment...</title></head></html>",
+                  {"Server": "cloudflare", "cf-mitigated": "challenge", "CF-RAY": "a630a18a4ea9d6f1-IAD"})
+
+
+@pytest.mark.parametrize("resp,kind", [
+    (CLOUDFLARE, "Cloudflare challenge"),
+    (Resp(403, "<title>Just a moment...</title>", {"Server": "cloudflare"}), "Cloudflare challenge"),
+    (Resp(202, "", {"x-amzn-waf-action": "challenge"}), "AWS WAF challenge"),
+    (Resp(403, "Forbidden", {"Server": "nginx"}), ""),
+    (Resp(200, "<title>Just a moment...</title>", {"Server": "cloudflare"}), ""),
+])
+def test_bot_check(resp, kind):
+    assert core.bot_check(resp) == kind
+
+
+def test_get_soup_records_a_bot_check(monkeypatch, capsys):
+    monkeypatch.setattr(core, "BLOCKED_HOSTS", {})
+    monkeypatch.setattr(core.requests, "get", lambda *a, **k: CLOUDFLARE)
+    assert core.get_soup("https://www.sfu.edu.hk/en/career/x/index.html") is None
+    assert core.BLOCKED_HOSTS == {"www.sfu.edu.hk": "Cloudflare challenge"}
+    assert "HTTP 403, Cloudflare challenge" in capsys.readouterr().out
+
+    monkeypatch.setattr(core.requests, "get", lambda *a, **k: Resp(404, "Not found"))
+    assert core.get_soup("https://www.example.edu.hk/gone") is None
+    assert "www.example.edu.hk" not in core.BLOCKED_HOSTS

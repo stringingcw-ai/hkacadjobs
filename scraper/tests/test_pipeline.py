@@ -57,6 +57,8 @@ def run(tmp_path, monkeypatch):
                 r = results[name]
                 if isinstance(r, Exception):
                     raise r
+                if callable(r):
+                    r = r()
                 return [dict(x) for x in r]
             return scrape
 
@@ -116,6 +118,26 @@ def test_crash_keeps_previous_rows_and_recovery_is_not_new(run):
     rows, _, _ = run(3, {"hku": hku(*range(12))})
     assert not new_ids(rows)
     assert {r["date_added"] for r in rows.values()} == {"2026-09-01"}
+
+
+def turned_away():
+    """A scraper whose site answered with a bot check (as SFU's has since 1 Dec 2026)."""
+    core.BLOCKED_HOSTS["www.example.edu.hk"] = "Cloudflare challenge"
+    return []
+
+
+def test_a_site_behind_a_bot_check_is_blocked_not_broken(run):
+    run(1, {"hku": hku(*range(12))})
+    rows, health, _ = run(2, {"hku": turned_away})
+    assert health["hku"]["status"] == "blocked"
+    assert health["hku"]["blocked_by"] == "www.example.edu.hk (Cloudflare challenge)"
+    assert health["hku"]["kept_from_previous"] == 12 and len(rows) == 12
+    # The nights it was turned away don't lower its usual count
+    rows, health, _ = run(3, {"hku": turned_away})
+    assert health["hku"]["expected"] == 12
+    # A bot check on one site doesn't mark the next one blocked
+    rows, health, _ = run(4, {"hku": turned_away, "cuhk": []})
+    assert health["cuhk"]["status"] == "empty"
 
 
 def test_short_absence_is_not_new_long_absence_is(run):
