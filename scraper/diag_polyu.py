@@ -1,45 +1,44 @@
-"""One-off: PolyU's job site became a JavaScript app (every listing page is a 632-char
-shell). Load it in a headless browser and record the data requests it makes, the
-rendered page, and what a job's own page looks like now. Read-only; removed after use."""
+"""One-off: PolyU's new job site reads JSON from /api/external-advertisements/. Print the
+shape of a listing (its jobs' fields) as a plain request, and the data requests a job's
+own page makes in a browser. Read-only; removed after use."""
 
+import json
+import re
+
+import requests
 from playwright.sync_api import sync_playwright
 
-BASE = "https://jobs.polyu.edu.hk"
+from core import HEADERS
+
+API = "https://jobs.polyu.edu.hk/api/external-advertisements"
+r = requests.get(f"{API}/listings/academic", headers=HEADERS, timeout=30)
+print("listing academic: HTTP", r.status_code, r.headers.get("content-type"))
+data = r.json()["data"]
+print("data keys:", list(data))
+for k, v in data.items():
+    if isinstance(v, list) and v and k != "departments":
+        print(f"\n'{k}': {len(v)} items; first two:")
+        print(json.dumps(v[:2], ensure_ascii=False, indent=1)[:2500])
+ref = None
+for k, v in data.items():
+    if isinstance(v, list) and v and isinstance(v[0], dict) and k != "departments":
+        first = v[0]
+        ref = next((str(first[f]) for f in first if re.search(r"ref|job|id|no", f, re.I)) if False else None, None)
+
+for slug in ("central_senior", "deans_heads", "rap", "research"):
+    rr = requests.get(f"{API}/listings/{slug}", headers=HEADERS, timeout=30).json()["data"]
+    print(f"{slug}: " + ", ".join(f"{k}={len(v)}" for k, v in rr.items() if isinstance(v, list)))
+
 seen = []
-
-def log(resp):
-    try:
-        rtype = resp.request.resource_type
-        if rtype in ("xhr", "fetch") or "json" in resp.headers.get("content-type", ""):
-            body = ""
-            try:
-                body = resp.text()[:600]
-            except Exception:
-                pass
-            seen.append((resp.request.method, resp.status, resp.url[:160], resp.headers.get("content-type", "")[:40], body))
-    except Exception:
-        pass
-
-
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)
     page = browser.new_page()
-    page.on("response", log)
-    for path in ("", "academic.php"):
-        url = f"{BASE}/{path}"
-        resp = page.goto(url, timeout=60000, wait_until="networkidle")
-        page.wait_for_timeout(4000)
-        text = " ".join(page.inner_text("body").split())
-        print(f"\n=== {url}: HTTP {resp.status if resp else '?'}, now at {page.url}, title {page.title()!r}")
-        print("  text:", text[:700])
-        links = sorted({a for a in page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
-                        if "polyu" in a})[:25]
-        print("  links:", links)
-        print("  rows/cards:", page.locator("tr").count(), "tr,", page.locator("[class*=job], [class*=Job]").count(), "job-class elements")
-    print("\n=== data requests:")
-    for m, s, u, ct, body in seen:
-        print(f"  {m} {s} {u} [{ct}]")
-        if body:
-            print("     ", body.replace("\n", " ")[:600])
-    # A job's own page, from the first link that looks like one
+    page.on("response", lambda resp: seen.append((resp.status, resp.url[:160], resp.text()[:1500]))
+            if "/api/" in resp.url else None)
+    page.goto("https://jobs.polyu.edu.hk/job_detail?job=260127005", timeout=60000, wait_until="networkidle")
+    page.wait_for_timeout(3000)
+    print("\n=== job page:", page.title(), "|", " ".join(page.inner_text("body").split())[:600])
     browser.close()
+print("\njob page data requests:")
+for s, u, body in seen:
+    print(f"  {s} {u}\n     {body[:1500]}")
