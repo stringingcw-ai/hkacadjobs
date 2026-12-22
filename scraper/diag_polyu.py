@@ -3,7 +3,6 @@ shape of a listing (its jobs' fields) as a plain request, and the data requests 
 own page makes in a browser. Read-only; removed after use."""
 
 import json
-import re
 
 import requests
 from playwright.sync_api import sync_playwright
@@ -19,15 +18,10 @@ for k, v in data.items():
     if isinstance(v, list) and v and k != "departments":
         print(f"\n'{k}': {len(v)} items; first two:")
         print(json.dumps(v[:2], ensure_ascii=False, indent=1)[:2500])
-ref = None
-for k, v in data.items():
-    if isinstance(v, list) and v and isinstance(v[0], dict) and k != "departments":
-        first = v[0]
-        ref = next((str(first[f]) for f in first if re.search(r"ref|job|id|no", f, re.I)) if False else None, None)
-
 for slug in ("central_senior", "deans_heads", "rap", "research"):
     rr = requests.get(f"{API}/listings/{slug}", headers=HEADERS, timeout=30).json()["data"]
-    print(f"{slug}: " + ", ".join(f"{k}={len(v)}" for k, v in rr.items() if isinstance(v, list)))
+    print(f"{slug}: jobs={len(rr['jobs'])}, showProjectTitle={rr.get('showProjectTitle')}, "
+          f"fields={sorted(rr['jobs'][0]) if rr['jobs'] else []}, first={json.dumps(rr['jobs'][:1], ensure_ascii=False)[:300]}")
 
 seen = []
 with sync_playwright() as p:
