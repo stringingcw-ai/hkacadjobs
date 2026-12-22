@@ -1,38 +1,40 @@
-"""One-off: PolyU's new job site reads JSON from /api/external-advertisements/. Print the
-shape of a listing (its jobs' fields) as a plain request, and the data requests a job's
-own page makes in a browser. Read-only; removed after use."""
+"""One-off: compare PolyU's new listing feed with the PolyU jobs in jobs.csv (do the
+refs carry over? how many feed jobs are still open?) and show a job's detail fields.
+Read-only; removed after use."""
 
+import collections
+import csv
 import json
+from datetime import date
+from pathlib import Path
 
 import requests
-from playwright.sync_api import sync_playwright
 
-from core import HEADERS
+from core import HEADERS, parse_date_text
 
 API = "https://jobs.polyu.edu.hk/api/external-advertisements"
-r = requests.get(f"{API}/listings/academic", headers=HEADERS, timeout=30)
-print("listing academic: HTTP", r.status_code, r.headers.get("content-type"))
-data = r.json()["data"]
-print("data keys:", list(data))
-for k, v in data.items():
-    if isinstance(v, list) and v and k != "departments":
-        print(f"\n'{k}': {len(v)} items; first two:")
-        print(json.dumps(v[:2], ensure_ascii=False, indent=1)[:2500])
-for slug in ("central_senior", "deans_heads", "rap", "research"):
-    rr = requests.get(f"{API}/listings/{slug}", headers=HEADERS, timeout=30).json()["data"]
-    print(f"{slug}: jobs={len(rr['jobs'])}, showProjectTitle={rr.get('showProjectTitle')}, "
-          f"fields={sorted(rr['jobs'][0]) if rr['jobs'] else []}, first={json.dumps(rr['jobs'][:1], ensure_ascii=False)[:300]}")
+stored = {r["reference"]: r for r in csv.DictReader(open(Path(__file__).parent.parent / "jobs.csv", encoding="utf-8"))
+          if r["university"] == "PolyU"}
+today = date.today().isoformat()
+print(f"stored PolyU rows: {len(stored)}")
+feed = {}
+for slug in ("central_senior", "deans_heads", "academic", "rap", "research"):
+    jobs = requests.get(f"{API}/listings/{slug}", headers=HEADERS, timeout=30).json()["data"]["jobs"]
+    dates = collections.Counter()
+    for j in jobs:
+        d = parse_date_text(j.get("closeDateDescription", "").strip())
+        dates["open" if (d[:4].isdigit() and d >= today) else "closed" if d[:4].isdigit() else f"other:{j.get('closeDateDescription', '')[:30]}"] += 1
+        feed[j["refno"]] = (slug, d, j)
+    print(f"{slug}: {len(jobs)} jobs; closing dates {dict(dates.most_common(6))}")
+both = set(feed) & set(stored)
+print(f"\nfeed refnos: {len(feed)}; stored refs in feed: {len(both)} of {len(stored)}; "
+      f"feed jobs open and not stored: {sum(1 for k, (s, d, j) in feed.items() if k not in stored and (not d[:4].isdigit() or d >= today))}")
+missing = [r for k, r in stored.items() if k not in feed]
+print("stored but not in feed:", len(missing), [(r['reference'], r['deadline']) for r in missing[:8]])
+open_research = sorted((d for k, (s, d, j) in feed.items() if s == "research"), reverse=True)
+print("research closing dates, newest 5 / oldest 5:", open_research[:5], open_research[-5:])
 
-seen = []
-with sync_playwright() as p:
-    browser = p.chromium.launch(headless=True)
-    page = browser.new_page()
-    page.on("response", lambda resp: seen.append((resp.status, resp.url[:160], resp.text()[:1500]))
-            if "/api/" in resp.url else None)
-    page.goto("https://jobs.polyu.edu.hk/job_detail?job=260127005", timeout=60000, wait_until="networkidle")
-    page.wait_for_timeout(3000)
-    print("\n=== job page:", page.title(), "|", " ".join(page.inner_text("body").split())[:600])
-    browser.close()
-print("\njob page data requests:")
-for s, u, body in seen:
-    print(f"  {s} {u}\n     {body[:1500]}")
+job = requests.get(f"{API}/job", params={"job": "260127005", "page": "detail"}, headers=HEADERS, timeout=30).json()["data"]
+print("\ndetail data keys:", list(job), "| job keys:", list(job.get("job", {})))
+print(json.dumps({k: (v if not isinstance(v, str) or len(v) < 120 else v[:120] + "…") for k, v in job["job"].items()},
+                 ensure_ascii=False, indent=1)[:2500])
