@@ -1,40 +1,30 @@
-"""One-off: compare PolyU's new listing feed with the PolyU jobs in jobs.csv (do the
-refs carry over? how many feed jobs are still open?) and show a job's detail fields.
-Read-only; removed after use."""
+"""One-off: dry run of the rewritten PolyU scraper against its new JSON feed, compared
+with jobs.csv (nothing is written). Removed after use."""
 
-import collections
 import csv
-import json
-from datetime import date
+import time
 from pathlib import Path
 
-import requests
+import core
+from sites.polyu import scrape_polyu
 
-from core import HEADERS, parse_date_text
+rows = {r["id"]: r for r in csv.DictReader(open(Path(__file__).parent.parent / "jobs.csv", encoding="utf-8"))}
+core._existing_descriptions.update({k: v.get("description", "") for k, v in rows.items()})
+core._previous_rows.update(rows)
+old = {k: v for k, v in rows.items() if v["university"] == "PolyU"}
 
-API = "https://jobs.polyu.edu.hk/api/external-advertisements"
-stored = {r["reference"]: r for r in csv.DictReader(open(Path(__file__).parent.parent / "jobs.csv", encoding="utf-8"))
-          if r["university"] == "PolyU"}
-today = date.today().isoformat()
-print(f"stored PolyU rows: {len(stored)}")
-feed = {}
-for slug in ("central_senior", "deans_heads", "academic", "rap", "research"):
-    jobs = requests.get(f"{API}/listings/{slug}", headers=HEADERS, timeout=30).json()["data"]["jobs"]
-    dates = collections.Counter()
-    for j in jobs:
-        d = parse_date_text(j.get("closeDateDescription", "").strip())
-        dates["open" if (d[:4].isdigit() and d >= today) else "closed" if d[:4].isdigit() else f"other:{j.get('closeDateDescription', '')[:30]}"] += 1
-        feed[j["refno"]] = (slug, d, j)
-    print(f"{slug}: {len(jobs)} jobs; closing dates {dict(dates.most_common(6))}")
-both = set(feed) & set(stored)
-print(f"\nfeed refnos: {len(feed)}; stored refs in feed: {len(both)} of {len(stored)}; "
-      f"feed jobs open and not stored: {sum(1 for k, (s, d, j) in feed.items() if k not in stored and (not d[:4].isdigit() or d >= today))}")
-missing = [r for k, r in stored.items() if k not in feed]
-print("stored but not in feed:", len(missing), [(r['reference'], r['deadline']) for r in missing[:8]])
-open_research = sorted((d for k, (s, d, j) in feed.items() if s == "research"), reverse=True)
-print("research closing dates, newest 5 / oldest 5:", open_research[:5], open_research[-5:])
-
-job = requests.get(f"{API}/job", params={"job": "260127005", "page": "detail"}, headers=HEADERS, timeout=30).json()["data"]
-print("\ndetail data keys:", list(job), "| job keys:", list(job.get("job", {})))
-print(json.dumps({k: (v if not isinstance(v, str) or len(v) < 120 else v[:120] + "…") for k, v in job["job"].items()},
-                 ensure_ascii=False, indent=1)[:2500])
+start = time.time()
+jobs = scrape_polyu()
+ids = {j["id"] for j in jobs}
+print(f"\ntook {time.time() - start:.0f}s; scraped {len(jobs)}; stored PolyU {len(old)}; carried over {len(ids & old.keys())}; "
+      f"new {len(ids - old.keys())}")
+gone = [r for k, r in old.items() if k not in ids]
+print("stored not found:", [(r["id"], r["deadline"], r["title"][:40]) for r in gone])
+diff = [(j["id"], old[j["id"]]["deadline"], j["deadline"]) for j in jobs if j["id"] in old and old[j["id"]]["deadline"] != j["deadline"]]
+print(f"deadline differs: {len(diff)}", diff[:6])
+tdiff = [(old[j["id"]]["title"][:40], j["title"][:40]) for j in jobs if j["id"] in old and old[j["id"]]["title"] != j["title"]]
+print(f"title differs: {len(tdiff)}", tdiff[:4])
+ddiff = [(old[j["id"]]["department"][:35], j["department"][:35]) for j in jobs if j["id"] in old and old[j["id"]]["department"] != j["department"]]
+print(f"department differs: {len(ddiff)}", ddiff[:4])
+for j in [j for j in jobs if j["id"] not in old][:3]:
+    print(f"\n--- {j['id']} {j['date_posted']} {j['deadline']} {j['title'][:60]} | {j['apply_url']}\n{j['description'][:900]}")

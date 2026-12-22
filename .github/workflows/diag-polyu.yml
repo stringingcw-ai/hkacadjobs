@@ -1,7 +1,7 @@
 name: PolyU listing check (one-off)
 
-# The data requests PolyU's new JavaScript job site makes in a browser, after the
-# 22 Dec 2026 run found no listings (scraper/diag_polyu.py). Read-only, no secrets. Runs on pushes to this
+# Dry run of the rewritten PolyU scraper against its new JSON feed, compared with
+# jobs.csv (scraper/diag_polyu.py). Read-only, no secrets. Runs on pushes to this
 # branch only and is removed after use.
 on:
   push:
