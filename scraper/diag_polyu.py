@@ -1,32 +1,45 @@
-"""One-off: the 22 Dec 2026 run found 0 PolyU listings (usually ~187) with no fetch
-errors. What do PolyU's five listing pages return to a GitHub runner now? Read-only;
-removed after use."""
+"""One-off: PolyU's job site became a JavaScript app (every listing page is a 632-char
+shell). Load it in a headless browser and record the data requests it makes, the
+rendered page, and what a job's own page looks like now. Read-only; removed after use."""
 
-import re
-
-import requests
-from bs4 import BeautifulSoup
-
-from core import HEADERS, bot_check
-from sites.polyu import scrape_polyu_page
+from playwright.sync_api import sync_playwright
 
 BASE = "https://jobs.polyu.edu.hk"
-for path in ("central_senior.php", "deans_heads.php", "academic.php", "rap.php", "research.php"):
-    url = f"{BASE}/{path}"
+seen = []
+
+def log(resp):
     try:
-        r = requests.get(url, headers=HEADERS, timeout=30)
-    except requests.RequestException as e:
-        print(f"{path}: {e}")
-        continue
-    soup = BeautifulSoup(r.text, "html.parser")
-    title = soup.title.get_text(strip=True)[:80] if soup.title else "(none)"
-    tables = soup.find_all("table")
-    rows = sum(len(t.find_all("tr")) for t in tables)
-    print(f"\n{path}: HTTP {r.status_code}, final URL {r.url}, {len(r.text)} chars, title {title!r}, "
-          f"bot check {bot_check(r) or 'no'}, tables {len(tables)}, rows {rows}, parsed {len(scrape_polyu_page(url))}")
-    print("  text starts:", " ".join(soup.get_text(" ").split())[:300])
-    if tables:
-        print("  first table rows:", [" | ".join(c.get_text(' ', strip=True)[:40] for c in tr.find_all(['td', 'th']))
-                                     for tr in tables[0].find_all("tr")[:3]])
-    links = sorted({a["href"] for a in soup.select("a[href]") if re.search(r"job|vacanc|career", a["href"], re.I)})[:10]
-    print("  job-like links:", links)
+        rtype = resp.request.resource_type
+        if rtype in ("xhr", "fetch") or "json" in resp.headers.get("content-type", ""):
+            body = ""
+            try:
+                body = resp.text()[:600]
+            except Exception:
+                pass
+            seen.append((resp.request.method, resp.status, resp.url[:160], resp.headers.get("content-type", "")[:40], body))
+    except Exception:
+        pass
+
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(headless=True)
+    page = browser.new_page()
+    page.on("response", log)
+    for path in ("", "academic.php"):
+        url = f"{BASE}/{path}"
+        resp = page.goto(url, timeout=60000, wait_until="networkidle")
+        page.wait_for_timeout(4000)
+        text = " ".join(page.inner_text("body").split())
+        print(f"\n=== {url}: HTTP {resp.status if resp else '?'}, now at {page.url}, title {page.title()!r}")
+        print("  text:", text[:700])
+        links = sorted({a for a in page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
+                        if "polyu" in a})[:25]
+        print("  links:", links)
+        print("  rows/cards:", page.locator("tr").count(), "tr,", page.locator("[class*=job], [class*=Job]").count(), "job-class elements")
+    print("\n=== data requests:")
+    for m, s, u, ct, body in seen:
+        print(f"  {m} {s} {u} [{ct}]")
+        if body:
+            print("     ", body.replace("\n", " ")[:600])
+    # A job's own page, from the first link that looks like one
+    browser.close()

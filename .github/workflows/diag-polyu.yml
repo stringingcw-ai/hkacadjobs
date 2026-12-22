@@ -1,7 +1,7 @@
 name: PolyU listing check (one-off)
 
-# What PolyU's job listing pages return to a GitHub runner after the 22 Dec 2026 run
-# found none (scraper/diag_polyu.py). Read-only, no secrets. Runs on pushes to this
+# The data requests PolyU's new JavaScript job site makes in a browser, after the
+# 22 Dec 2026 run found no listings (scraper/diag_polyu.py). Read-only, no secrets. Runs on pushes to this
 # branch only and is removed after use.
 on:
   push:
@@ -30,7 +30,9 @@ jobs:
           cache-dependency-path: scraper/requirements.txt
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
 
       - name: Check PolyU
         run: python diag_polyu.py
