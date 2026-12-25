@@ -1,202 +1,121 @@
 """Hong Kong Polytechnic University: job scraper."""
 
-import re
+import json
+
+import requests
+from bs4 import BeautifulSoup
 
 from core import (
-    clean, detect_rank, detect_type, get_soup, is_active, is_within_retention, make_id,
-    parse_date_text,
+    clean, detect_rank, detect_type, HEADERS, is_active, is_within_retention, make_id,
+    parse_date_text, _existing_descriptions, _has_good_desc, _previous_rows,
 )
+
+# PolyU's job site became a JavaScript app on 21/22 Dec 2026: the old listing pages
+# (academic.php, ...) now return an empty app shell, and the app reads JSON from here.
+SITE = "https://jobs.polyu.edu.hk"
+API = f"{SITE}/api/external-advertisements"
+# The categories scraped before the change; management and general posts were never
+# included.
+CATEGORIES = ("central_senior", "deans_heads", "academic", "rap", "research")
+
+
+def get_json(path, params=None):
+    """The `data` of an API response; raises if the request or the API fails."""
+    resp = requests.get(f"{API}/{path}", params=params, headers=HEADERS, timeout=30)
+    resp.raise_for_status()
+    body = resp.json()
+    if not body.get("success"):
+        raise RuntimeError(f"{path}: {body.get('message') or 'not successful'}")
+    return body["data"]
+
+
+BREAK = "\ue000"  # marks where a line ends; newlines in the HTML are just spaces
+
+
+def html_text(html):
+    """Plain text of a description's HTML, a line per paragraph, list item or heading;
+    bold text and links stay inside their sentence."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for br in soup.find_all("br"):
+        br.replace_with(BREAK)
+    for block in soup.find_all(["p", "li", "div", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "ul", "ol", "table"]):
+        block.insert_before(BREAK)
+        block.append(BREAK)
+    return "\n".join(line for line in (clean(t) for t in soup.get_text().split(BREAK)) if line)
 
 
 def scrape_polyu_detail(ref, debug=False):
-    """
-    Fetch a PolyU job detail page and extract the description and posting date.
-    URL: https://jobs.polyu.edu.hk/job_detail.php?job={ref}
-    Returns (description: str, date_posted: str) — either may be "" on failure.
-    """
-    url = f"https://jobs.polyu.edu.hk/job_detail.php?job={ref}"
-    soup = get_soup(url, timeout=10)
-    if not soup:
+    """A job's description and posting date from its detail feed (the data behind
+    jobs.polyu.edu.hk/job_detail?job=<ref>). Returns (description, date_posted),
+    either "" when it can't be read."""
+    try:
+        data = get_json("job", {"job": ref, "page": "detail"})
+    except Exception as e:
+        print(f"  ⚠️  PolyU job {ref}: {e}")
         return "", ""
-
-    # Remove noise
-    for tag in soup.find_all(["nav", "header", "footer", "script", "style"]):
-        tag.decompose()
-
+    job = data.get("job") or {}
     if debug:
-        print(f"\n  🔍 DEBUG {url}")
-        for tag in soup.find_all(["div", "td", "table", "p"], limit=40):
-            cls = tag.get("class", "")
-            idd = tag.get("id", "")
-            t   = clean(tag.get_text(" "))[:100]
-            if t:
-                print(f"    <{tag.name} class={cls} id={idd}>: {t}")
+        print(f"\n  🔍 DEBUG PolyU job {ref}: available={data.get('available')}")
+        print(json.dumps({k: v if not isinstance(v, str) else v[:200] for k, v in job.items()},
+                         ensure_ascii=False, indent=1))
+    if not data.get("available") or not job:
         return "", ""
-
-    # Extract posting date — "Posting date: DD Month YYYY" appears in page body
-    page_text = soup.get_text("\n")
-    date_posted = ""
-    pd_m = re.search(r"Posting date[:\s]+([A-Za-z0-9 ]+)", page_text, re.I)
-    if pd_m:
-        date_posted = parse_date_text(pd_m.group(1).strip())
-
-    # PolyU job descriptions live in div.ITS_Content_RichTextEditor
-    content = soup.find("div", class_="ITS_Content_RichTextEditor")
-    if content:
-        seen = set()
-        parts = []
-        for p in content.find_all("p"):
-            t = clean(p.get_text(" "))
-            # Normalise whitespace for dedup comparison
-            key = re.sub(r"\s+", " ", t).lower()
-            if t and key not in seen:
-                seen.add(key)
-                parts.append(t)
-        if parts:
-            return "\n\n".join(parts)[:8000], date_posted
-
-    # Fallback: largest text block
-    candidates = [
-        clean(tag.get_text(" "))
-        for tag in soup.find_all(["div", "td", "section"])
-        if 150 < len(clean(tag.get_text(" "))) < 5000
-    ]
-    if candidates:
-        return max(candidates, key=len)[:8000], date_posted
-
-    return "", date_posted
+    parts = [html_text(job.get(k)) for k in ("description", "remuneration", "extraDescription")]
+    description = "\n\n".join(p for p in parts if p)[:8000]
+    return description, parse_date_text(clean(job.get("postingDate", "")))
 
 
-def scrape_polyu_page(url, position_type_override=None):
-    """
-    Scrape one PolyU jobs listing page (table format).
-    Column layout across pages:
-      Col 0: Department/Unit
-      Col 1: Position (always the job title)
-      Col 2: Project Title (research.php only — extra column)
-      Col 2/3: Closing Date
-      Col 3/4: Ref No.
-    """
-    soup = get_soup(url)
-    if not soup:
-        return []
-
-    jobs = []
-    table = soup.find("table")
-    if not table:
-        return []
-
-    for row in table.find_all("tr")[1:]:  # skip header row
-        cols = row.find_all("td")
-        if len(cols) < 3:
+def listings():
+    """Every job in the scraped categories, deduplicated by reference number. A
+    category that doesn't load is skipped (and said so); the others still count."""
+    raw, seen = [], set()
+    for slug in CATEGORIES:
+        try:
+            jobs = get_json(f"listings/{slug}").get("jobs") or []
+        except Exception as e:
+            print(f"  ⚠️  PolyU {slug} listing failed: {e}")
             continue
-
-        texts = [clean(col.get_text()) for col in cols]
-
-        # Ref is always a 7-10 digit number
-        ref = ""
-        for t in texts:
-            if re.match(r"^\d{7,10}$", t.replace(" ", "")):
-                ref = t.replace(" ", "")
-                break
-        if not ref:
-            continue
-
-        dept  = texts[0]
-        title = re.sub(r"\s+", " ", texts[1])  # always col 1 = Position
-
-        # Project title: present only on research.php (5 cols)
-        # It sits in col 2 when there are 5+ cols and col 2 isn't a date or ref
-        project_title = ""
-        if len(cols) >= 5:
-            candidate = texts[2]
-            if candidate and candidate != ref and not re.search(r"\d{4}", candidate):
-                project_title = candidate
-
-        # Deadline: first cell that parses as a date
-        deadline = ""
-        for t in texts:
-            parsed = parse_date_text(t)
-            if parsed and parsed != t:
-                deadline = parsed
-                break
-
-        if not title:
-            continue
-
-        description = title
-        if project_title:
-            description += f" — Project: {project_title}"
-        description += f" ({dept}). See application link for full details."
-
-        jobs.append({
-            "ref":         ref,
-            "title":       title,
-            "dept":        dept,
-            "deadline":    deadline,
-            "pos_type":    position_type_override or detect_type(title),
-            "description": description,
-        })
-
-    return jobs
+        for j in jobs:
+            ref = clean(j.get("refno", ""))
+            title = clean(j.get("position", ""))
+            if not ref or not title or ref in seen:
+                continue
+            seen.add(ref)
+            raw.append({
+                "ref":      ref,
+                "title":    title,
+                "dept":     clean(j.get("department", "")),
+                "project":  clean(j.get("projectTitle", "")),
+                "deadline": parse_date_text(clean(j.get("closeDateDescription", ""))),
+            })
+    return raw
 
 
 def scrape_polyu():
-    """
-    PolyU — scrapes all 5 job listing pages, then fetches each detail page
-    for the full job description.
-
-    Pages:
-      Central & Senior Management  → central_senior.php
-      Deans & Heads                → deans_heads.php
-      Academic / Teaching          → academic.php
-      Research Assistant Professor → rap.php
-      Research / Project Posts     → research.php
-    """
+    """PolyU: the listing feed of each category, then each new job's detail feed for
+    its description (jobs with a summary already keep it)."""
     print("📋 Scraping PolyU...")
+    raw = listings()
+    print(f"  ↳ Found {len(raw)} listings across all categories")
 
-    base = "https://jobs.polyu.edu.hk"
-    pages = [
-        (f"{base}/central_senior.php", "Full-time"),
-        (f"{base}/deans_heads.php",    "Full-time"),
-        (f"{base}/academic.php",       "Full-time"),
-        (f"{base}/rap.php",            "Full-time"),
-        (f"{base}/research.php",       "Full-time"),
-    ]
-
-    # Step 1: collect all jobs from all listing pages
-    raw_jobs = []
-    seen_refs = set()
-    for url, pos_type in pages:
-        page_jobs = scrape_polyu_page(url, pos_type)
-        for j in page_jobs:
-            if j["ref"] not in seen_refs:
-                seen_refs.add(j["ref"])
-                raw_jobs.append(j)
-
-    print(f"  ↳ Found {len(raw_jobs)} listings across all pages")
-
-    # Step 2: fetch detail pages only for jobs within the retention window
-    active_jobs = [j for j in raw_jobs if is_within_retention(j["deadline"])]
-    skipped = len(raw_jobs) - len(active_jobs)
-    print(f"  ↳ Fetching detail pages for {len(active_jobs)} jobs (skipped {skipped} expired)...")
-    jobs = []
-    for idx, j in enumerate(active_jobs, 1):
-        ref      = j["ref"]
-        title    = j["title"]
-        dept     = j["dept"]
-        deadline = j["deadline"]
-
-        apply_url                = f"{base}/job_detail.php?job={ref}"
-        description, date_posted = scrape_polyu_detail(ref)
+    active = [j for j in raw if is_within_retention(j["deadline"])]
+    print(f"  ↳ {len(active)} open or recently closed (skipped {len(raw) - len(active)} closed earlier)")
+    jobs, fetched = [], 0
+    for j in active:
+        ref, title, dept, deadline = j["ref"], j["title"], j["dept"], j["deadline"]
+        job_id = make_id("POLYU", ref)
+        apply_url = f"{SITE}/job_detail?job={ref}"
+        if _has_good_desc(job_id):
+            description = _existing_descriptions[job_id]
+            date_posted = (_previous_rows.get(job_id) or {}).get("date_posted", "")
+        else:
+            description, date_posted = scrape_polyu_detail(ref)
+            fetched += 1
         if not description:
-            description = j.get("description") or f"{title} — {dept}. See {apply_url} for full details."
-
-        if idx % 10 == 0 or idx == len(active_jobs):
-            print(f"  ↳ {idx}/{len(active_jobs)} detail pages fetched")
-
+            description = (f"{title}{' — Project: ' + j['project'] if j['project'] else ''} ({dept}). "
+                           f"See application link for full details.")
         jobs.append({
-            "id":               make_id("POLYU", ref),
+            "id":               job_id,
             "title":            title,
             "rank":             detect_rank(title),
             "university":       "PolyU",
@@ -206,12 +125,12 @@ def scrape_polyu():
             "is_new":           "TRUE" if is_active(deadline) else "FALSE",
             "date_posted":      date_posted,
             "reference":        ref,
-            "position_type":    j["pos_type"],
+            "position_type":    detect_type(title),
             "salary":           "",
             "start_date":       "",
             "apply_url":        apply_url,
             "description":      description,
         })
-
+    print(f"  ↳ Read {fetched} job pages for descriptions")
     print(f"  ✅ PolyU: {len(jobs)} jobs found")
     return jobs

@@ -4,6 +4,13 @@ All notable changes to HKAcadJobs are recorded here, grouped by date.
 
 ---
 
+## 2026-12-22
+
+### Scraping and data
+- PolyU jobs are found again. PolyU rebuilt its job site as a JavaScript app on 21/22 Dec, so the 22 Dec run found no PolyU jobs (the site kept showing the previous day's). The scraper now reads the data the new site itself loads. PolyU jobs keep their ids, so jobs already listed aren't announced as new again, and their links now go to the new job pages
+
+---
+
 ## 2026-12-07
 
 ### Scraping and data
