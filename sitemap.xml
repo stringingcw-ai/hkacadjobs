@@ -4,7 +4,7 @@
     <loc>https://www.hkacadjobs.org/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/2027-all-fields-in-economics-assistant-associate-full-profes-hkust-189152/</loc>
@@ -39,6 +39,10 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/accounting-officer-thei-6a5e3b5731/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/accounting-supervisor-thei-dde76728e5/</loc>
     <lastmod>2026-09-29</lastmod>
   </url>
@@ -65,10 +69,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/administrative-officer-assistant-executive-officer-office-ad-lu-3133/</loc>
     <lastmod>2026-11-20</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/administrative-officer-finance-carrying-the-job-title-of-sen-cuhk-9f1612a738/</loc>
-    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/administrative-officer-lu-3130/</loc>
@@ -117,10 +117,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-academic-registrar-hkbu-26270374/</loc>
     <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/assistant-academic-support-officer-n-hs-hkmu-26002ui/</loc>
-    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-accounting-manager-fa-financial-reporting-hkbu-26270245/</loc>
@@ -173,6 +169,10 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-associate-professor-in-digital-technology-and-comp-cuhk-9d602d09c0/</loc>
     <lastmod>2026-02-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/assistant-computer-officer-carrying-the-job-title-of-senior--cuhk-c5762afa41/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-computer-officer-cuhk-1ec2794adc/</loc>
@@ -235,20 +235,8 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/assistant-lecturers-several-posts-hku-537755/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-library-officer-library-assistant-hkbu-26270330/</loc>
     <lastmod>2026-11-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/assistant-manager-at-the-rank-of-executive-officer-hku-537819/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/assistant-manager-at-the-rank-of-executive-officer-hku-538024/</loc>
-    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-manager-at-the-rank-of-executive-officer-hku-538153/</loc>
@@ -391,10 +379,6 @@
     <lastmod>2026-10-13</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/assistant-professor-hsu-3790/</loc>
-    <lastmod>2026-06-06</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-professor-in-environmental-engineering-and-sustain-eduhk-2601124/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -499,10 +483,6 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/assistant-research-officer-holding-the-functional-title-of-a-hku-538139/</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-research-officer-holding-the-functional-title-of-d-hku-537938/</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
@@ -517,10 +497,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-research-officer-lu-3145/</loc>
     <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/assistant-research-officer-research-officer-hku-537726/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-research-officer-research-officer-hku-538086/</loc>
@@ -539,8 +515,12 @@
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/assistant-technical-manager-hku-538226/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-technical-manager-senior-technical-officer-hku-538183/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/assistant-to-vice-president-academics-cum-provost-lu-3129/</loc>
@@ -593,10 +573,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/associate-professor-assistant-professor-hkchc-will/</loc>
     <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/associate-professor-assistant-professor-hsu-3910/</loc>
-    <lastmod>2026-11-14</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/associate-professor-assistant-professor-hsu-3941/</loc>
@@ -835,6 +811,22 @@
     <lastmod>2026-10-30</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/chair-professor-professor-associate-professor-assistant-prof-cityu-uac-r43226/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/chair-professor-professor-associate-professor-assistant-prof-cityu-uac-r43326/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/chair-professor-professor-associate-professor-assistant-prof-cityu-uac-r43426/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/chair-professor-professor-associate-professor-assistant-prof-cityu-uac-r43526/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/chair-professor-professor-associate-professor-assistant-prof-hkbu-25260287/</loc>
     <lastmod>2026-10-10</lastmod>
   </url>
@@ -881,6 +873,10 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/chief-instructor-low-altitude-technologies-c-ty-amec-ci-lat--vtc-f210dfcb4b/</loc>
     <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/clerical-assistant-s-customer-service-cuhk-7559ad5f83/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/clerk-i-clerk-ii-in-the-tech-landmark-hku-538055/</loc>
@@ -975,10 +971,6 @@
     <lastmod>2026-07-10</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/clinical-professional-consultant-fractional-cuhk-85636b07f2/</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/clinical-professional-consultant-s-cuhk-50d36b81d5/</loc>
     <lastmod>2026-02-24</lastmod>
   </url>
@@ -1023,6 +1015,10 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/computer-technician-ii-cuhk-c1ff0d84d3/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/consultant-student-learning-advisor-cityu-uac-t23526/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -1041,10 +1037,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/coordinator-of-cell-group-and-counselling-ministries-hkbu-26270397/</loc>
     <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/course-developer-master-of-science-in-diagnostic-ultrasonogr-hkmu-26002un/</loc>
-    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/courses-hkuspace-f4a02e0a15/</loc>
@@ -1087,6 +1079,10 @@
     <lastmod>2026-02-24</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/dental-hygienist-cuhk-3b44ca1dea/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/dental-surgeon-cuhk-6b2fa1f30c/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -1119,14 +1115,6 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/director-of-hong-kong-branch-of-national-engineering-researc-polyu-251022019/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/director-of-the-teaching-and-learning-innovation-centre-tali-hku-537918/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/director-school-of-hotel-tourism-management-cuhk-business-sc-cuhk-f26c141750/</loc>
     <lastmod>2026-02-24</lastmod>
   </url>
@@ -1153,22 +1141,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/environmental-social-and-governance-esg-for-marketing-course-hkuspace-18cb321f21/</loc>
     <lastmod>2026-11-10</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/executive-assistant-at-the-rank-of-clerk-ii-hku-537629/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/executive-assistant-at-the-rank-of-clerk-ii-hku-537782/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/executive-assistant-at-the-rank-of-clerk-ii-hku-537905/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/executive-assistant-at-the-rank-of-clerk-ii-hku-538038/</loc>
-    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-assistant-at-the-rank-of-clerk-ii-hku-538039/</loc>
@@ -1212,11 +1184,11 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-assistant-ii-in-pcll-conversion-examination-and-ad-hkuspace-70fe2b4032/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-assistant-ii-in-the-college-of-humanities-and-law-hkuspace-eaf2a79212/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-assistant-ii-in-the-directorate-office-hkuspace-a1d95b564d/</loc>
@@ -1263,10 +1235,6 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/executive-officer-clerk-i-holding-the-functional-title-of-se-hku-538029/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-officer-clerk-i-holding-the-functional-title-of-se-hku-538152/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
@@ -1283,20 +1251,12 @@
     <lastmod>2026-11-12</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/executive-officer-hku-537332/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-officer-hku-537878/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-officer-hku-537909/</loc>
     <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/executive-officer-hku-537957/</loc>
-    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-officer-hku-538159/</loc>
@@ -1315,8 +1275,28 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/executive-officer-holding-the-functional-title-of-programme--hku-538242/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/executive-officer-holding-the-functional-title-of-project-of-hku-538217/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-officer-holding-the-functional-title-of-senior-com-hku-537391/</loc>
     <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/executive-officer-i-ii-cuhk-3a2f324d99/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/executive-officer-i-ii-cuhk-ae253e16b4/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/executive-officer-ii-cuhk-0ec9f27608/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-officer-ii-cuhk-7b419a3709/</loc>
@@ -1329,10 +1309,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-officer-in-the-graduate-school-of-the-research-ser-hku-538200/</loc>
     <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/executive-officer-in-the-student-inclusion-and-support-of-ce-hku-537355/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/executive-officer-senior-executive-assistant-at-the-rank-of--hku-537922/</loc>
@@ -1387,10 +1363,6 @@
     <lastmod>2026-02-23</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/full-time-it-manager-in-the-faculty-of-education-hku-538179/</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/full-time-part-time-certificated-dental-surgery-assistant-i--hku-538068/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -1403,6 +1375,10 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/full-time-part-time-postdoctoral-fellow-research-associate-c-cuhk-b763a4918d/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/full-time-part-time-research-assistant-hkust-11126/</loc>
     <lastmod>2026-09-29</lastmod>
   </url>
@@ -1412,26 +1388,18 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/full-time-part-time-research-assistant-s-ai-research-and-dev-cuhk-62dc7097e7/</loc>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/full-time-part-time-research-assistant-s-cuhk-80cbc865df/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/full-time-part-time-research-associate-research-assistant-cuhk-95449443c1/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/full-time-part-time-senior-research-assistant-research-assis-hku-537873/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/full-time-post-doctoral-fellow-hku-537864/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/full-time-post-doctoral-fellow-in-the-faculty-of-education-hku-537834/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
@@ -1449,10 +1417,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/full-time-research-assistant-hkust-189721/</loc>
     <lastmod>2026-11-23</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/full-time-research-assistant-i-ii-in-the-division-of-oral-ma-hku-536877/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/full-time-research-assistant-i-ii-in-the-school-of-nursing-hku-537805/</loc>
@@ -1647,10 +1611,6 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/information-technology-manager-ito-hkmu-26002um/</loc>
-    <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/information-technology-manager-systems-operation-unit-hkbu-26270343/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
@@ -1715,16 +1675,16 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/junior-research-assistant-cuhk-ce1ab894ea/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/knowledge-transfer-officer-hkbu-26270206/</loc>
     <lastmod>2026-09-29</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/laboratory-assistant-in-the-central-research-laboratory-hku-538206/</loc>
     <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/laboratory-assistant-laboratory-attendant-hku-537715/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/laboratory-technician-at-the-rank-of-research-assistant-ii-hku-538178/</loc>
@@ -1767,10 +1727,6 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/lecturer-cuhk-afe66c0ab5/</loc>
-    <lastmod>2026-10-31</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/lecturer-cuhk-cb5002d6cf/</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
@@ -1781,10 +1737,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/lecturer-hksyu-ef_lc_pt_2026-11-19/</loc>
     <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/lecturer-hku-537848/</loc>
-    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/lecturer-hku-538044/</loc>
@@ -1831,20 +1783,12 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/lecturer-s-cuhk-7a3f900a54/</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/lecturer-senior-lecturer-assistant-professor-associate-profe-hksyu-10a9b05486/</loc>
     <lastmod>2026-03-02</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/lecturer-senior-lecturer-assistant-professor-associate-profe-hksyu-121c1e2162/</loc>
     <lastmod>2026-03-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/lecturer-senior-lecturer-hku-537252/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/lecturer-sustainable-urban-planning-and-gis-cuhk-239773b28c/</loc>
@@ -1908,15 +1852,15 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/national-security-and-legal-education-research-centre-eduhk-2601067/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/neuroscience-and-neurological-diseases-faculty-positions-hkust-184383/</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/nurse-holding-the-functional-title-of-research-nurse-hku-537266/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/nursing-officer-cuhk-4f46e453fd/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/o-pa-el-pte-att1-12-26-vtc-0f8c61fff4/</loc>
@@ -1928,7 +1872,7 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/o-vdpo-ptd-i-ea-09-26-vtc-681fb8e3b6/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/officer-assistant-officer-hkbu-26270284/</loc>
@@ -1937,6 +1881,14 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/officer-carrying-the-job-title-of-assistant-manager-academic-cuhk-1c5d5fdfa6/</loc>
     <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/officer-carrying-the-job-title-of-college-affairs-officer-cuhk-ae5b80e5cb/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/officer-cuhk-8eb3ce2f01/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/officer-cuhk-a6437fc9e3/</loc>
@@ -1979,8 +1931,8 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-daytime-lecturer-building-services-engineering-o-m-vtc-9455b16877/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-daytime-lecturer-building-services-engineering-o-t-vtc-9455b16877/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-fieldwork-supervisor-hksyu-77391c06f9/</loc>
@@ -2044,11 +1996,11 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-lecturer-tran-1271acf-spr-27-a-ss-hkmu-26002ws/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-lecturer-tran-3265acf-spr-27-a-ss-hkmu-26002wt/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-lecturers-cityu-uac-t05526/</loc>
@@ -2083,6 +2035,14 @@
     <lastmod>2026-03-06</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-nurse-cuhk-80791c35bf/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-officer-cuhk-ab182158eb/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-officer-office-of-taught-postgraduate-programmes-cuhk-2340826cca/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -2097,6 +2057,14 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-project-associate-project-assistant-polyu-261229001/</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-project-technical-assistant-polyu-261231004/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-research-administrative-assistant-polyu-261231010/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-cityu-ur-t06125/</loc>
@@ -2143,10 +2111,6 @@
     <lastmod>2026-10-09</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-hksyu-13cc7f0b29/</loc>
-    <lastmod>2026-12-09</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-hksyu-982db4909a/</loc>
     <lastmod>2026-03-02</lastmod>
   </url>
@@ -2167,16 +2131,8 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-i-ii-hku-537708/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-i-ii-in-the-school-of-nursing-hku-538060/</loc>
     <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-i-ii-in-the-school-of-public-he-hku-537716/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-i-ii-r6832-s-t-hkmu-26002w6/</loc>
@@ -2191,11 +2147,19 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-ii-thei-5b77ca6f96/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-ii-at-the-school-of-public-heal-hku-538215/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-in-lady-ho-tung-hall-hku-538062/</loc>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-ii-r6b23-4-months-a-ss-hkmu-26002xe/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-ii-r6b23-6-months-a-ss-hkmu-26002xf/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-ii-thei-5b77ca6f96/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
@@ -2228,7 +2192,7 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-polyu-261230003/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-s-cuhk-2ff2d1d296/</loc>
@@ -2239,20 +2203,16 @@
     <lastmod>2026-10-09</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-research-assistant-s-junior-research-assistant-s-cuhk-914a3665c5/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-research-associate-assistant-i-ii-technical-assist-hkmu-26000pu/</loc>
-    <lastmod>2026-10-24</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-associate-part-time-research-assistant-polyu-261224006/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-associate-polyu-261229008/</loc>
     <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-research-associate-polyu-261231013/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-research-associate-research-assistant-i-ii-technic-hkmu-26002wg/</loc>
@@ -2283,20 +2243,12 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-student-research-assistant-hku-537290/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-student-research-assistant-hku-537344/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/part-time-student-research-assistant-at-the-school-of-public-hku-538214/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-student-research-assistant-in-the-division-of-heal-hku-538156/</loc>
     <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-student-research-assistant-research-assistant-i-in-hku-537959/</loc>
-    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/part-time-student-research-assistant-several-posts-in-the-di-hku-537632/</loc>
@@ -2311,16 +2263,8 @@
     <lastmod>2026-08-01</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/part-time-temporary-term-student-counsellor-o-yc-kb-yc-kf-sd-vtc-7995c1a730/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/parttime-audio-visual-av-technician-hksyu-csc_it_pt_2026-12-04/</loc>
     <lastmod>2026-12-06</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/physiotherapist-ii-hku-537366/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/position-hkbu-26270325/</loc>
@@ -2351,6 +2295,10 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/position-hku-538223/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/position-hkuspace-55aaf56293/</loc>
     <lastmod>2026-03-14</lastmod>
   </url>
@@ -2361,10 +2309,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/position-thei-7a29a1c3a5/</loc>
     <lastmod>2026-09-29</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/position-vtc-075a50c46b/</loc>
-    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/position-vtc-542ad7bc7e/</loc>
@@ -2403,14 +2347,6 @@
     <lastmod>2026-09-29</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-ai-driven-peptide-drug-design-and-model-hkust-190225/</loc>
-    <lastmod>2026-11-23</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-artificial-intelligence-or-hardware-sys-hku-537358/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-assistant-research-engineer-research-as-hkust-9345/</loc>
     <lastmod>2026-09-29</lastmod>
   </url>
@@ -2419,19 +2355,11 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-536944/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537011/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537497/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537509/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
@@ -2451,24 +2379,8 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537698/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537727/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537763/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537811/</loc>
     <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537846/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-hku-537853/</loc>
@@ -2571,24 +2483,12 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-photonics-in-the-department-of-physi-hku-537843/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-the-department-of-social-work-and-so-hku-537514/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-the-division-of-geriatric-medicine-o-hku-538203/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-the-division-of-haematology-medical--hku-538046/</loc>
     <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-the-division-of-restorative-dental-s-hku-537760/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-the-hku-pasteur-research-pole-of-the-hku-538169/</loc>
@@ -2599,24 +2499,12 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-the-school-of-nursing-hku-537268/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-the-school-of-nursing-hku-538013/</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-in-urban-and-transport-planning-hku-538073/</loc>
     <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-inorganic-synthesis-several-posts-hku-536993/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-pdf-in-the-division-of-epidemiology-and-hku-537663/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-ref-537977-hku-537977/</loc>
@@ -2655,18 +2543,6 @@
     <lastmod>2026-02-23</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-several-posts-in-metabolic-medicine-and-hku-537308/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-several-posts-in-peptide-chemistry-and--hku-537420/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-several-posts-in-the-division-of-public-hku-537526/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellow-various-positions-hkust-9689/</loc>
     <lastmod>2026-02-23</lastmod>
   </url>
@@ -2681,10 +2557,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellows-in-the-hk-institute-of-quantum-science-hku-538048/</loc>
     <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellows-research-assistants-hkust-192415/</loc>
-    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-fellows-research-assistants-in-marine-computer-hkust-8076/</loc>
@@ -2728,10 +2600,6 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/post-doctoral-research-fellow-traditional-chinese-medicine-hkbu-26270359/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/postdoc-b-a-hkmu-26002ra/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2819,10 +2687,6 @@
     <lastmod>2026-10-04</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-in-transport-urban-environment-and-spati-hku-537709/</loc>
-    <lastmod>2026-11-24</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-lu-2452/</loc>
     <lastmod>2026-02-23</lastmod>
   </url>
@@ -2856,10 +2720,6 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-part-time-project-technical-assistant-polyu-261112006/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-polyu-260706014/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -3087,6 +2947,10 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-s-cuhk-79e71ad864/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-s-cuhk-7c397a510b/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
@@ -3101,6 +2965,26 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-s-research-assistant-s-cuhk-24eb101a4e/</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-s-research-associate-s-carrying-the-job--cuhk-1717e6bca3/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-s-research-associate-s-research-assistan-cuhk-0362068c49/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-s-research-associate-s-research-assistan-cuhk-6712a97796/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-s-research-associate-s-research-assistan-cuhk-941c7ee95f/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-s-research-associate-s-research-assistan-cuhk-aa2ba98fbc/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/postdoctoral-fellow-senior-research-assistant-cityu-ur-t16126/</loc>
@@ -3161,10 +3045,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/professor-associate-professor-assistant-professor-ai-for-hea-cuhk-64b6deba05/</loc>
     <lastmod>2026-09-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/professor-associate-professor-assistant-professor-business-e-cuhk-64f6b71514/</loc>
-    <lastmod>2026-08-07</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/professor-associate-professor-assistant-professor-chinese-li-cityu-uac-r39826/</loc>
@@ -3311,10 +3191,6 @@
     <lastmod>2026-02-22</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/professor-associate-professor-assistant-professor-operations-cuhk-5414f4c2f3/</loc>
-    <lastmod>2026-08-07</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/professor-associate-professor-assistant-professor-ophthalmol-cityu-uac-c634/</loc>
     <lastmod>2026-02-22</lastmod>
   </url>
@@ -3380,11 +3256,11 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/professor-associate-professor-in-international-relations-com-hku-538212/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/professor-associate-professor-in-public-administration-in-th-hku-538213/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/professor-associate-professor-in-sociology-social-stratifica-hku-537766/</loc>
@@ -3487,10 +3363,6 @@
     <lastmod>2026-02-24</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/professor-s-associate-professor-s-assistant-professor-s-clin-cuhk-8cfed41464/</loc>
-    <lastmod>2026-02-24</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/professor-s-associate-professor-s-assistant-professor-s-cuhk-0da422b326/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -3568,7 +3440,7 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/programme-manager-fractional-50-appointment-in-chinese-medic-hkuspace-b3c0b87911/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/programme-manager-hkbu-26270376/</loc>
@@ -3585,10 +3457,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/programme-manager-in-sports-exercise-and-recreation-manageme-hkuspace-69c5f073c4/</loc>
     <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/programme-officer-at-the-rank-of-technical-officer-hku-537870/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/programme-officer-lu-2750/</loc>
@@ -3631,10 +3499,6 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/project-assistant-full-time-part-time-polyu-261224013/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/project-assistant-hkbu-26270180/</loc>
     <lastmod>2026-09-10</lastmod>
   </url>
@@ -3645,10 +3509,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/project-assistant-hku-537973/</loc>
     <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/project-assistant-part-time-project-assistant-polyu-261217007/</loc>
-    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/project-assistant-polyu-261211010/</loc>
@@ -3667,10 +3527,6 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/project-associate-polyu-261217008/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/project-associate-polyu-261229011/</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -3685,10 +3541,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/project-associate-project-assistant-project-technical-assist-polyu-261110005/</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/project-coordinator-marketing-and-events-at-the-rank-of-cler-hku-538052/</loc>
-    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/project-executive-site-management-at-the-rank-of-technical-o-hku-538177/</loc>
@@ -3879,16 +3731,16 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-cuhk-00e9314af6/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-cuhk-434005ee1a/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-cuhk-5c12cabd4f/</loc>
     <lastmod>2026-11-20</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-cuhk-8fed18282c/</loc>
-    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-cuhk-da30c66108/</loc>
@@ -3899,8 +3751,16 @@
     <lastmod>2026-02-24</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-cuhk-f2250b6186/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-cuhk-fbd51621c4/</loc>
     <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-cuhk-fd122e9149/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-department-of-accountancy-hkbu-25260134/</loc>
@@ -3932,11 +3792,19 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-full-time-part-time-polyu-261230005/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-full-time-part-time-polyu-261231001/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-full-time-research-assistant-part-time-cityu-ur-t16226/</loc>
     <lastmod>2026-09-12</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-full-time-research-assistant-part-time-cityu-ur-t20126/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-health-care-management-and-health-policy-cityu-ur-t13925/</loc>
@@ -4047,10 +3915,6 @@
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-hkust-191455/</loc>
-    <lastmod>2026-11-22</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-hkust-6999/</loc>
     <lastmod>2026-02-28</lastmod>
   </url>
@@ -4080,34 +3944,22 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-eduhk-2601089/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-eduhk-2601121/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-eduhk-2601099/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-eduhk-2601127/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-eduhk-2601108/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-hardware-hku-537707/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-hku-536191/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-hku-537369/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-eduhk-2601134/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-hku-537643/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-hku-537759/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
@@ -4135,36 +3987,16 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-holding-the-functional-title-of-proj-hku-537267/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-holding-the-functional-title-of-proj-hku-537990/</loc>
-    <lastmod>2026-11-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-department-of-medicine-hku-537895/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-department-of-paediatrics-and-hku-537944/</loc>
     <lastmod>2026-11-28</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-department-of-pharmacology-an-hku-536743/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-department-of-social-work-and-hku-537767/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-division-of-endocrinology-and-hku-538190/</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-division-of-epidemiology-and--hku-537808/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-division-of-gastroenterology--hku-538239/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-division-of-haematology-medic-hku-538045/</loc>
@@ -4187,14 +4019,6 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-school-of-nursing-hku-536956/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-school-of-nursing-hku-537554/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-school-of-nursing-hku-538063/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -4203,19 +4027,15 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-in-the-school-of-nursing-hku-538241/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-part-time-eduhk-2600738/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-several-posts-hku-537086/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-several-posts-hku-537793/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-several-posts-in-antibody-protein-de-hku-537307/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
@@ -4227,10 +4047,6 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-ii-software-hku-537703/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-i-in-the-department-of-geography-ref-5374-hku-537460/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
@@ -4239,8 +4055,12 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-ii-eduhk-2601099/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-ii-eduhk-2601107/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-ii-eduhk-2601127/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-ii-hku-537511/</loc>
@@ -4249,10 +4069,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-ii-hku-537626/</loc>
     <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-ii-hku-538001/</loc>
-    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-ii-hku-538093/</loc>
@@ -4315,15 +4131,7 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-polyu-261215010/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-polyu-261218003/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-polyu-261224002/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -4447,10 +4255,6 @@
     <lastmod>2026-10-24</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-professor-hku-537920/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-professor-hku-538042/</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
@@ -4459,19 +4263,7 @@
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-professor-holding-the-title-of-project-ma-hku-537247/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-professor-in-artificial-intelligence-polyu-261216008/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-professor-in-biomarker-discovery-and-clin-hku-537311/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-professor-in-robotics-and-ai-for-smart-ci-polyu-261125011/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
@@ -4527,10 +4319,6 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-assistant-professor-postdoctoral-fellow-in-mechanic-hku-537462/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-professor-rap-post-doctoral-fellow-pdf-se-hku-537924/</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
@@ -4575,8 +4363,16 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-s-carrying-the-job-title-of-ai-research-a-cuhk-2e931880a8/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-s-carrying-the-job-title-of-assistant-ai--cuhk-02abf95a44/</loc>
     <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-s-cuhk-cb2d414080/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-s-cuhk-f081668e52/</loc>
@@ -4589,6 +4385,10 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-s-hkust-9723/</loc>
     <lastmod>2026-09-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-assistant-s-junior-research-assistant-s-cuhk-305d573923/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-assistant-s-junior-research-assistant-s-cuhk-3a548e3849/</loc>
@@ -4623,14 +4423,6 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-associate-data-analyst-cuhk-5c0f55a06e/</loc>
-    <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-associate-full-time-hkust-190352/</loc>
-    <lastmod>2026-11-23</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-associate-hkust-187667/</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
@@ -4659,10 +4451,6 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-associate-polyu-261204008/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-associate-polyu-261224009/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -4673,6 +4461,14 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-associate-project-associate-research-assistant-proj-polyu-260903004/</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-associate-project-associate-research-assistant-proj-polyu-261231011/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-associate-project-associate-research-assistant-proj-polyu-261231014/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-associate-research-assistant-cuhk-8b72000149/</loc>
@@ -4688,10 +4484,6 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-associate-research-assistant-full-time-part-time-polyu-261221006/</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-associate-research-assistant-full-time-part-time-polyu-261224008/</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -4717,6 +4509,10 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-associate-research-assistant-polyu-261221008/</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-associate-research-assistant-polyu-261231012/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-associate-senior-research-assistant-hkbu-26270322/</loc>
@@ -4755,6 +4551,14 @@
     <lastmod>2026-02-24</lastmod>
   </url>
   <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-fellow-postdoctoral-fellow-research-assistant-full--polyu-261231002/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-fellow-postdoctoral-fellow-research-assistant-full--polyu-261231003/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
     <loc>https://www.hkacadjobs.org/jobs/research-fellow-postdoctoral-fellow-research-associate-proje-polyu-260814016/</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -4765,6 +4569,10 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-fellow-postdoctoral-fellow-research-associate-resea-polyu-261215006/</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/research-fellow-postdoctoral-fellow-research-associate-resea-polyu-261231005/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-fellow-postdoctoral-fellow-senior-research-assistan-cityu-ur-t20025/</loc>
@@ -4785,10 +4593,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-fellow-research-associate-hkbu-26270152/</loc>
     <lastmod>2026-09-05</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/research-officer-assistant-research-officer-in-the-departmen-hku-537310/</loc>
-    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/research-officer-assistant-research-officer-in-the-departmen-hku-538105/</loc>
@@ -4911,10 +4715,6 @@
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-at-the-rank-of-clerk-i-hku-537720/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-at-the-rank-of-clerk-i-hku-537910/</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
@@ -4923,24 +4723,8 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-at-the-rank-of-clerk-i-hku-538186/</loc>
-    <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-executive-assistant-at-the-rank-o-hku-537666/</loc>
     <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-executive-assistant-at-the-rank-o-hku-537695/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-executive-assistant-at-the-rank-o-hku-537713/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-executive-assistant-at-the-rank-o-hku-538005/</loc>
-    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-executive-assistant-at-the-rank-o-hku-538182/</loc>
@@ -4949,10 +4733,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-executive-assistant-at-the-rank-o-hku-538197/</loc>
     <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-executive-assistant-hku-537958/</loc>
-    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-executive-assistant-executive-assistant-i-hksyu-c35fa8b1c8/</loc>
@@ -5028,7 +4808,7 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-lecturer-lecturer-assistant-lecturer-hku-538191/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-lecturer-lecturer-clinical-fractional-appointment-50--hkmu-26002uk/</loc>
@@ -5187,10 +4967,6 @@
     <lastmod>2026-02-23</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-project-fellow-polyu-261217009/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-project-officer-low-altitude-technologies-c-ty-amec-s-vtc-ebbea4fd5d/</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -5219,10 +4995,6 @@
     <lastmod>2026-09-02</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-research-assistant-hku-537702/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-research-assistant-hku-538091/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
@@ -5232,10 +5004,6 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-research-assistant-holding-the-functional-title-of-pr-hku-537579/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-research-assistant-holding-the-functional-title-of-se-hku-537322/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
@@ -5280,10 +5048,6 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-research-assistant-research-assistant-i-ii-computatio-hku-537874/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-research-assistant-research-assistant-i-ii-hku-537828/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
@@ -5379,16 +5143,12 @@
     <lastmod>2026-02-22</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-technical-assistant-in-bioresearch-support-core-hku-538035/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-technical-assistant-in-proteomics-and-metabolomics-co-hku-538031/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-technical-officer-hku-538018/</loc>
     <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/senior-technical-officer-hku-538122/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-technical-officer-hku-538173/</loc>
@@ -5397,14 +5157,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-technical-officer-several-posts-in-the-division-of-pu-hku-538094/</loc>
     <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-technical-officer-technical-officer-hku-537309/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/senior-technical-officer-technical-officer-in-proteomics-and-hku-538032/</loc>
-    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/senior-technical-officer-technical-officer-in-the-school-of--hku-538127/</loc>
@@ -5425,10 +5177,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/student-advising-officer-at-the-rank-of-executive-officer-hku-538167/</loc>
     <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/student-affairs-manager-thei-c7b67493b8/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/student-research-assistant-research-assistant-ii-research-as-hku-538164/</loc>
@@ -5461,6 +5209,10 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/teaching-assistant-hku-537723/</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/teaching-assistant-hku-538238/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/teaching-assistant-s-cuhk-1db9507283/</loc>
@@ -5583,14 +5335,6 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/technical-officer-hku-537947/</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/technical-officer-hku-538003/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/technical-officer-hku-538016/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -5603,20 +5347,8 @@
     <lastmod>2026-12-11</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/technical-officer-in-imaging-and-flow-cytometry-core-hku-538034/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/technical-officer-senior-technical-assistant-hku-538095/</loc>
     <lastmod>2026-12-19</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/technical-officer-senior-technical-assistant-in-biobank-core-hku-538033/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/technical-officer-several-posts-hku-538030/</loc>
-    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/technician-part-time-hsu-3964/</loc>
@@ -5633,6 +5365,10 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/temporary-helper-part-time-hkuspace-316738b902/</loc>
     <lastmod>2026-03-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hkacadjobs.org/jobs/temporary-research-assistant-i-ii-a-ss-hkmu-26002xc/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/temporary-research-assistant-i-ii-r6832-s-t-hkmu-26002vw/</loc>
@@ -5711,10 +5447,6 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
-    <loc>https://www.hkacadjobs.org/jobs/tenure-track-clinical-associate-professor-clinical-assistant-hku-536819/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
     <loc>https://www.hkacadjobs.org/jobs/tenure-track-clinical-professor-clinical-associate-professor-hku-537128/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
@@ -5724,10 +5456,6 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/tenure-track-clinical-professor-clinical-associate-professor-hku-537425/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/tenure-track-clinical-professor-several-posts-hku-536818/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
@@ -5784,18 +5512,6 @@
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/tenure-track-professor-associate-professor-assistant-profess-hku-536106/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/tenure-track-professor-associate-professor-assistant-profess-hku-536374/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/tenure-track-professor-associate-professor-assistant-profess-hku-536701/</loc>
-    <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/tenure-track-professor-associate-professor-assistant-profess-hku-536704/</loc>
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
@@ -5885,10 +5601,6 @@
   <url>
     <loc>https://www.hkacadjobs.org/jobs/term-assistant-lecturer-vtc-df82beac67/</loc>
     <lastmod>2026-12-31</lastmod>
-  </url>
-  <url>
-    <loc>https://www.hkacadjobs.org/jobs/term-event-coordinator-vtc-6abee52e09/</loc>
-    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.hkacadjobs.org/jobs/term-executive-assistant-ii-vtc-995f277c75/</loc>
