@@ -1,133 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-12-02",
-   "run_at": "2026-12-02T14:50:31+00:00",
-   "total_jobs": 1686,
-   "new_jobs": 49,
-   "results": {
-    "polyu": {
-     "university": "PolyU",
-     "status": "ok",
-     "scraped": 177,
-     "expected": 165,
-     "kept_from_previous": 0
-    },
-    "eduhk": {
-     "university": "EdUHK",
-     "status": "ok",
-     "scraped": 57,
-     "expected": 52,
-     "kept_from_previous": 0
-    },
-    "lingnan": {
-     "university": "LU",
-     "status": "ok",
-     "scraped": 93,
-     "expected": 97,
-     "kept_from_previous": 0
-    },
-    "hku": {
-     "university": "HKU",
-     "status": "ok",
-     "scraped": 372,
-     "expected": 421,
-     "kept_from_previous": 0
-    },
-    "hkust": {
-     "university": "HKUST",
-     "status": "ok",
-     "scraped": 131,
-     "expected": 155,
-     "kept_from_previous": 0
-    },
-    "cityu": {
-     "university": "CityU",
-     "status": "ok",
-     "scraped": 194,
-     "expected": 194,
-     "kept_from_previous": 0
-    },
-    "hkbu": {
-     "university": "HKBU",
-     "status": "ok",
-     "scraped": 182,
-     "expected": 176,
-     "kept_from_previous": 0
-    },
-    "cuhk": {
-     "university": "CUHK",
-     "status": "ok",
-     "scraped": 204,
-     "expected": 219,
-     "kept_from_previous": 0
-    },
-    "hkmu": {
-     "university": "HKMU",
-     "status": "ok",
-     "scraped": 53,
-     "expected": 43,
-     "kept_from_previous": 0
-    },
-    "hsu": {
-     "university": "HSU",
-     "status": "ok",
-     "scraped": 19,
-     "expected": 20,
-     "kept_from_previous": 0
-    },
-    "sfu": {
-     "university": "SFU",
-     "status": "empty",
-     "scraped": 0,
-     "expected": 42,
-     "kept_from_previous": 42
-    },
-    "hksyu": {
-     "university": "HKSYU",
-     "status": "ok",
-     "scraped": 42,
-     "expected": 44,
-     "kept_from_previous": 0
-    },
-    "vtc": {
-     "university": "VTC",
-     "status": "ok",
-     "scraped": 54,
-     "expected": 50,
-     "kept_from_previous": 0
-    },
-    "hkuspace": {
-     "university": "HKUSPACE",
-     "status": "ok",
-     "scraped": 30,
-     "expected": 31,
-     "kept_from_previous": 0
-    },
-    "cpce": {
-     "university": "CPCE",
-     "status": "ok",
-     "scraped": 27,
-     "expected": 27,
-     "kept_from_previous": 0
-    },
-    "chuhai": {
-     "university": "HKCHC",
-     "status": "ok",
-     "scraped": 4,
-     "expected": 3,
-     "kept_from_previous": 0
-    },
-    "thei": {
-     "university": "THEI",
-     "status": "ok",
-     "scraped": 34,
-     "expected": 31,
-     "kept_from_previous": 0
-    }
-   }
-  },
-  {
    "date": "2026-12-04",
    "run_at": "2026-12-03T19:18:11+00:00",
    "total_jobs": 1697,
@@ -3831,6 +3704,134 @@
      "status": "ok",
      "scraped": 27,
      "expected": 26,
+     "kept_from_previous": 0
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "run_at": "2027-01-01T23:01:40+00:00",
+   "total_jobs": 1489,
+   "new_jobs": 7,
+   "results": {
+    "polyu": {
+     "university": "PolyU",
+     "status": "ok",
+     "scraped": 171,
+     "expected": 189,
+     "kept_from_previous": 0
+    },
+    "eduhk": {
+     "university": "EdUHK",
+     "status": "ok",
+     "scraped": 48,
+     "expected": 49,
+     "kept_from_previous": 0
+    },
+    "lingnan": {
+     "university": "LU",
+     "status": "ok",
+     "scraped": 93,
+     "expected": 93,
+     "kept_from_previous": 0
+    },
+    "hku": {
+     "university": "HKU",
+     "status": "ok",
+     "scraped": 281,
+     "expected": 367,
+     "kept_from_previous": 0
+    },
+    "hkust": {
+     "university": "HKUST",
+     "status": "empty",
+     "scraped": 0,
+     "expected": 130,
+     "kept_from_previous": 129
+    },
+    "cityu": {
+     "university": "CityU",
+     "status": "ok",
+     "scraped": 200,
+     "expected": 195,
+     "kept_from_previous": 0
+    },
+    "hkbu": {
+     "university": "HKBU",
+     "status": "ok",
+     "scraped": 167,
+     "expected": 168,
+     "kept_from_previous": 0
+    },
+    "cuhk": {
+     "university": "CUHK",
+     "status": "ok",
+     "scraped": 196,
+     "expected": 200,
+     "kept_from_previous": 0
+    },
+    "hkmu": {
+     "university": "HKMU",
+     "status": "ok",
+     "scraped": 22,
+     "expected": 22,
+     "kept_from_previous": 0
+    },
+    "hsu": {
+     "university": "HSU",
+     "status": "ok",
+     "scraped": 9,
+     "expected": 10,
+     "kept_from_previous": 0
+    },
+    "sfu": {
+     "university": "SFU",
+     "status": "blocked",
+     "scraped": 0,
+     "expected": 0,
+     "kept_from_previous": 0,
+     "blocked_by": "www.sfu.edu.hk (Cloudflare challenge)"
+    },
+    "hksyu": {
+     "university": "HKSYU",
+     "status": "ok",
+     "scraped": 46,
+     "expected": 46,
+     "kept_from_previous": 0
+    },
+    "vtc": {
+     "university": "VTC",
+     "status": "partial",
+     "scraped": 26,
+     "expected": 48,
+     "kept_from_previous": 22
+    },
+    "hkuspace": {
+     "university": "HKUSPACE",
+     "status": "ok",
+     "scraped": 35,
+     "expected": 30,
+     "kept_from_previous": 0
+    },
+    "cpce": {
+     "university": "CPCE",
+     "status": "ok",
+     "scraped": 29,
+     "expected": 29,
+     "kept_from_previous": 0
+    },
+    "chuhai": {
+     "university": "HKCHC",
+     "status": "ok",
+     "scraped": 13,
+     "expected": 13,
+     "kept_from_previous": 0
+    },
+    "thei": {
+     "university": "THEI",
+     "status": "ok",
+     "scraped": 27,
+     "expected": 27,
      "kept_from_previous": 0
     }
    }
